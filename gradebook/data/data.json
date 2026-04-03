@@ -1,0 +1,56 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Zana"
+    },
+    {
+      "id": 2,
+      "name": "Ilir"
+    },
+    {
+      "id": 3,
+      "name": "Marigona"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS101",
+      "title": "Intro to CS"
+    },
+    {
+      "code": "MATH200",
+      "title": "Discrete Math"
+    }
+  ],
+  "enrollments": [
+    {
+      "student_id": 1,
+      "course_code": "CS101",
+      "grades": [
+        95.0
+      ]
+    },
+    {
+      "student_id": 1,
+      "course_code": "MATH200",
+      "grades": [
+        88.0
+      ]
+    },
+    {
+      "student_id": 2,
+      "course_code": "CS101",
+      "grades": [
+        91.0
+      ]
+    },
+    {
+      "student_id": 3,
+      "course_code": "MATH200",
+      "grades": [
+        84.0
+      ]
+    }
+  ]
+}
